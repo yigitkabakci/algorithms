@@ -47,11 +47,12 @@ class Analyzer:
         """
         results = []
         
-        # Projede istenen 3 veri tipi [cite: 20-23]
+        # Projede istenen 4 veri tipi
         data_types = {
             "Random": DataGenerator.get_random_data,
             "Reverse Sorted": DataGenerator.get_reverse_sorted_data,
-            "Partially Sorted": DataGenerator.get_partially_sorted_data
+            "Partially Sorted": DataGenerator.get_partially_sorted_data,
+            "Already Sorted": DataGenerator.get_already_sorted_data
         }
         
         for size in sizes:

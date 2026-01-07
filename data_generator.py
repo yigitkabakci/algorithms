@@ -36,8 +36,14 @@ class DataGenerator:
             
         return data
 
+    @staticmethod
+    def get_already_sorted_data(size):
+        # Already sorted data (ascending order)
+        return list(range(size))
+
 # Test etmek için basit bir blok
 if __name__ == "__main__":
     print("Random (10):", DataGenerator.get_random_data(10))
     print("Reverse (10):", DataGenerator.get_reverse_sorted_data(10))
     print("Partially (10):", DataGenerator.get_partially_sorted_data(10))
+    print("Already Sorted (10):", DataGenerator.get_already_sorted_data(10))
